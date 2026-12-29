@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-28T22:27:03.798826",
-  "total_products": 515,
-  "total_companies": 145,
+  "last_updated": "2026-12-29T00:29:45.718947",
+  "total_products": 524,
+  "total_companies": 146,
   "products": [
     {
       "company": "A solution Co., Ltd.",
@@ -189,8 +189,8 @@
       "product_type": "Thread Certified Component",
       "device_type": "Infrastructure",
       "sub_category": "Wi-Fi Access Point",
-      "is_new": true,
-      "company_is_new": true
+      "is_new": false,
+      "company_is_new": false
     },
     {
       "company": "Aeotec Group GmbH",
@@ -702,7 +702,7 @@
       "product_type": "Built on Thread",
       "device_type": "Sensor",
       "sub_category": "Presence",
-      "is_new": true,
+      "is_new": false,
       "company_is_new": false
     },
     {
@@ -712,6 +712,15 @@
       "device_type": "Automation control",
       "sub_category": "Switch",
       "is_new": false,
+      "company_is_new": false
+    },
+    {
+      "company": "Dexatek Technology Ltd.,",
+      "product_name": "SIGMACASA Weather",
+      "product_type": "Built on Thread",
+      "device_type": "Sensor",
+      "sub_category": "Weather",
+      "is_new": true,
       "company_is_new": false
     },
     {
@@ -1134,8 +1143,8 @@
       "product_type": "Thread Certified Component",
       "device_type": "Infrastructure",
       "sub_category": "Gateway",
-      "is_new": true,
-      "company_is_new": true
+      "is_new": false,
+      "company_is_new": false
     },
     {
       "company": "HUZHOU DOORMA INTEL TECH CO LTD",
@@ -1544,6 +1553,15 @@
     },
     {
       "company": "IKEA of Sweden AB",
+      "product_name": "LÄNGDMÅTT pendant",
+      "product_type": "Built on Thread",
+      "device_type": "Lighting",
+      "sub_category": "Light",
+      "is_new": true,
+      "company_is_new": false
+    },
+    {
+      "company": "IKEA of Sweden AB",
       "product_name": "MYGGBETT door/window sensor (E2492)",
       "product_type": "Built on Thread",
       "device_type": "Sensor",
@@ -1563,15 +1581,6 @@
     {
       "company": "IKEA of Sweden AB",
       "product_name": "MYGGSPRAY wrlss mtn sensor (E2494)",
-      "product_type": "Built on Thread",
-      "device_type": "Sensor",
-      "sub_category": "Presence",
-      "is_new": false,
-      "company_is_new": false
-    },
-    {
-      "company": "IKEA of Sweden AB",
-      "product_name": "MYGGSPRAY wrlss mtn sensor (E2706)",
       "product_type": "Built on Thread",
       "device_type": "Sensor",
       "sub_category": "Presence",
@@ -1612,6 +1621,24 @@
       "device_type": "Module",
       "sub_category": "-",
       "is_new": false,
+      "company_is_new": false
+    },
+    {
+      "company": "Inovelli Labs Corporation",
+      "product_name": "Smart Dimmer Switch",
+      "product_type": "Built on Thread",
+      "device_type": "Lighting",
+      "sub_category": "Switch",
+      "is_new": true,
+      "company_is_new": false
+    },
+    {
+      "company": "Inovelli Labs Corporation",
+      "product_name": "Smart On/Off Switch",
+      "product_type": "Built on Thread",
+      "device_type": "Lighting",
+      "sub_category": "Switch",
+      "is_new": true,
       "company_is_new": false
     },
     {
@@ -1701,8 +1728,8 @@
       "product_type": "Built on Thread",
       "device_type": "Lighting",
       "sub_category": "Light",
-      "is_new": true,
-      "company_is_new": true
+      "is_new": false,
+      "company_is_new": false
     },
     {
       "company": "KASTA Technologies (AU) Pty LTD",
@@ -2097,8 +2124,8 @@
       "product_type": "Built on Thread",
       "device_type": "Window covering",
       "sub_category": "Blind",
-      "is_new": true,
-      "company_is_new": true
+      "is_new": false,
+      "company_is_new": false
     },
     {
       "company": "Lumi United Technology Co., Ltd",
@@ -2201,6 +2228,15 @@
     },
     {
       "company": "Lumi United Technology Co., Ltd",
+      "product_name": "Camera Hub G520 (Wired)",
+      "product_type": "Built on Thread",
+      "device_type": "Automation control",
+      "sub_category": "Hub",
+      "is_new": true,
+      "company_is_new": false
+    },
+    {
+      "company": "Lumi United Technology Co., Ltd",
       "product_name": "Climate Sensor W100",
       "product_type": "Built on Thread",
       "device_type": "Sensor",
@@ -2272,15 +2308,6 @@
       "company_is_new": false
     },
     {
-      "company": "Lumi United Technology Co., Ltd",
-      "product_name": "Downlight H1",
-      "product_type": "Built on Thread",
-      "device_type": "Lighting",
-      "sub_category": "Light",
-      "is_new": false,
-      "company_is_new": false
-    },
-    {
       "company": "MEAN WELL ENTERPRISES CO., LTD.",
       "product_name": "LED Driver",
       "product_type": "Built on Thread",
@@ -2313,7 +2340,7 @@
       "product_type": "Built on Thread",
       "device_type": "Safety",
       "sub_category": "Door lock",
-      "is_new": true,
+      "is_new": false,
       "company_is_new": false
     },
     {
@@ -2322,7 +2349,7 @@
       "product_type": "Built on Thread",
       "device_type": "Safety",
       "sub_category": "Door lock",
-      "is_new": true,
+      "is_new": false,
       "company_is_new": false
     },
     {
@@ -2450,15 +2477,6 @@
       "sub_category": "Air",
       "is_new": false,
       "company_is_new": false
-    },
-    {
-      "company": "NETGEAR INC",
-      "product_name": "Orbi 11BE WiFi 7 Tri-band Router",
-      "product_type": "Thread Certified Component",
-      "device_type": "Infrastructure",
-      "sub_category": "Wi-Fi Access Point",
-      "is_new": true,
-      "company_is_new": true
     },
     {
       "company": "NXP Semiconductors",
@@ -2790,7 +2808,7 @@
       "product_type": "Built on Thread",
       "device_type": "Safety",
       "sub_category": "Door lock",
-      "is_new": true,
+      "is_new": false,
       "company_is_new": false
     },
     {
@@ -2844,7 +2862,7 @@
       "product_type": "Built on Thread",
       "device_type": "Automation control",
       "sub_category": "Lighting",
-      "is_new": true,
+      "is_new": false,
       "company_is_new": false
     },
     {
@@ -2853,7 +2871,7 @@
       "product_type": "Built on Thread",
       "device_type": "Automation control",
       "sub_category": "Switch",
-      "is_new": true,
+      "is_new": false,
       "company_is_new": false
     },
     {
@@ -2988,7 +3006,7 @@
       "product_type": "Thread Certified Component",
       "device_type": "Chipset",
       "sub_category": "-",
-      "is_new": true,
+      "is_new": false,
       "company_is_new": false
     },
     {
@@ -3087,8 +3105,8 @@
       "product_type": "Built on Thread",
       "device_type": "Sensor",
       "sub_category": "Presence",
-      "is_new": true,
-      "company_is_new": true
+      "is_new": false,
+      "company_is_new": false
     },
     {
       "company": "Remotec Technology Ltd.",
@@ -3097,7 +3115,7 @@
       "device_type": "Window covering",
       "sub_category": "Blind, Curtain",
       "is_new": false,
-      "company_is_new": true
+      "company_is_new": false
     },
     {
       "company": "Remotec Technology Ltd.",
@@ -3105,6 +3123,15 @@
       "product_type": "Built on Thread",
       "device_type": "Lighting",
       "sub_category": "Switch",
+      "is_new": false,
+      "company_is_new": false
+    },
+    {
+      "company": "Renesas Electronics Corporation",
+      "product_name": "RA6B1",
+      "product_type": "Thread Certified Component",
+      "device_type": "Chipset",
+      "sub_category": "-",
       "is_new": true,
       "company_is_new": true
     },
@@ -3143,6 +3170,15 @@
       "sub_category": "Heating",
       "is_new": false,
       "company_is_new": false
+    },
+    {
+      "company": "SAMJIN Co. Ltd",
+      "product_name": "ThingsOne Presence Sensor",
+      "product_type": "Built on Thread",
+      "device_type": "Sensor",
+      "sub_category": "Presence",
+      "is_new": true,
+      "company_is_new": true
     },
     {
       "company": "SENSEREO LIMITED",
@@ -3353,6 +3389,24 @@
     },
     {
       "company": "Schneider Electric",
+      "product_name": "Intelligent Thermostat",
+      "product_type": "Built on Thread",
+      "device_type": "HVAC",
+      "sub_category": "-",
+      "is_new": true,
+      "company_is_new": false
+    },
+    {
+      "company": "Schneider Electric",
+      "product_name": "PoE Wi-Fi Access Point",
+      "product_type": "Thread Certified Component",
+      "device_type": "Infrastructure",
+      "sub_category": "Wi-Fi Access Point",
+      "is_new": true,
+      "company_is_new": false
+    },
+    {
+      "company": "Schneider Electric",
       "product_name": "Temperature/Humidity Sensor",
       "product_type": "Built on Thread",
       "device_type": "Sensor",
@@ -3420,8 +3474,8 @@
       "product_type": "Built on Thread",
       "device_type": "Sensor",
       "sub_category": "Agricultural",
-      "is_new": true,
-      "company_is_new": true
+      "is_new": false,
+      "company_is_new": false
     },
     {
       "company": "Shenzhen Haojai Lianchuang Technology Co.,Ltd",
@@ -3461,6 +3515,15 @@
     },
     {
       "company": "Shenzhen Heiman Technology Co., Ltd.",
+      "product_name": "Smart Multi-State Sensor",
+      "product_type": "Built on Thread",
+      "device_type": "Sensor",
+      "sub_category": "-",
+      "is_new": true,
+      "company_is_new": false
+    },
+    {
+      "company": "Shenzhen Heiman Technology Co., Ltd.",
       "product_name": "Smart Plug (HS2SK series)",
       "product_type": "Built on Thread",
       "device_type": "Automation control",
@@ -3483,7 +3546,7 @@
       "product_type": "Built on Thread",
       "device_type": "Safety",
       "sub_category": "Smoke alarm",
-      "is_new": true,
+      "is_new": false,
       "company_is_new": false
     },
     {
@@ -3502,7 +3565,7 @@
       "device_type": "Window covering",
       "sub_category": "-",
       "is_new": false,
-      "company_is_new": true
+      "company_is_new": false
     },
     {
       "company": "Shenzhen SDMC Technology Co., Ltd.",
@@ -3555,24 +3618,6 @@
       "product_type": "Built on Thread",
       "device_type": "Lighting",
       "sub_category": "Switch",
-      "is_new": false,
-      "company_is_new": false
-    },
-    {
-      "company": "Sichuan Changhong Neonet Technologies Co.,Ltd.",
-      "product_name": "Door Sensor",
-      "product_type": "Built on Thread",
-      "device_type": "Sensor",
-      "sub_category": "Contact",
-      "is_new": false,
-      "company_is_new": false
-    },
-    {
-      "company": "Sichuan Changhong Neonet Technologies Co.,Ltd.",
-      "product_name": "Water Leak Detector",
-      "product_type": "Built on Thread",
-      "device_type": "Sensor",
-      "sub_category": "Water",
       "is_new": false,
       "company_is_new": false
     },
@@ -3785,6 +3830,15 @@
     },
     {
       "company": "Tedee Sp. z o.o.",
+      "product_name": "Prosegur GO2",
+      "product_type": "Built on Thread",
+      "device_type": "Safety",
+      "sub_category": "Door lock",
+      "is_new": true,
+      "company_is_new": false
+    },
+    {
+      "company": "Tedee Sp. z o.o.",
       "product_name": "Tedee GO",
       "product_type": "Built on Thread",
       "device_type": "Safety",
@@ -3798,7 +3852,7 @@
       "product_type": "Built on Thread",
       "device_type": "Safety",
       "sub_category": "Door lock",
-      "is_new": true,
+      "is_new": false,
       "company_is_new": false
     },
     {
@@ -3816,7 +3870,7 @@
       "product_type": "Thread Certified Component",
       "device_type": "Chipset",
       "sub_category": "-",
-      "is_new": true,
+      "is_new": false,
       "company_is_new": false
     },
     {
@@ -3866,11 +3920,11 @@
     },
     {
       "company": "Texas Instruments Inc.",
-      "product_name": "EOL - CC1352R/P",
+      "product_name": "TI Simplelink Wireless MCU",
       "product_type": "Thread Certified Component",
       "device_type": "Chipset",
       "sub_category": "-",
-      "is_new": false,
+      "is_new": true,
       "company_is_new": false
     },
     {
@@ -3879,7 +3933,7 @@
       "product_type": "Built on Thread",
       "device_type": "Lighting",
       "sub_category": "Bulb",
-      "is_new": true,
+      "is_new": false,
       "company_is_new": false
     },
     {
@@ -3897,7 +3951,7 @@
       "product_type": "Built on Thread",
       "device_type": "Automation control",
       "sub_category": "Smart plug",
-      "is_new": true,
+      "is_new": false,
       "company_is_new": false
     },
     {
@@ -4104,7 +4158,7 @@
       "product_type": "Built on Thread",
       "device_type": "HVAC",
       "sub_category": "Heating",
-      "is_new": true,
+      "is_new": false,
       "company_is_new": false
     },
     {
@@ -4295,6 +4349,24 @@
       "sub_category": "Door lock",
       "is_new": false,
       "company_is_new": false
+    },
+    {
+      "company": "YKK AP Inc.",
+      "product_name": "Smart Home Hub(Door)",
+      "product_type": "Built on Thread",
+      "device_type": "Automation control",
+      "sub_category": "-",
+      "is_new": true,
+      "company_is_new": true
+    },
+    {
+      "company": "YKK AP Inc.",
+      "product_name": "Smart Home Hub(Window/Shutter)",
+      "product_type": "Built on Thread",
+      "device_type": "Automation control",
+      "sub_category": "-",
+      "is_new": true,
+      "company_is_new": true
     },
     {
       "company": "ZIMI INNOVATIONS PTY LTD",
@@ -4591,6 +4663,15 @@
       "device_type": "HVAC",
       "sub_category": "Heating",
       "is_new": false,
+      "company_is_new": false
+    },
+    {
+      "company": "tado",
+      "product_name": "Smart Thermostat X Gen2 Underfloor Heating",
+      "product_type": "Built on Thread",
+      "device_type": "HVAC",
+      "sub_category": "Temperature",
+      "is_new": true,
       "company_is_new": false
     },
     {

@@ -1,190 +1,155 @@
 {
-  "generated_at": "2026-11-28T22:27:03.896847",
-  "previous_date": "2026-10-28T20:31:10.063122",
+  "generated_at": "2026-12-29T00:29:45.886445",
+  "previous_date": "2026-11-28T22:27:03.798826",
   "is_first_run": false,
   "new_companies": [
-    "AM Co., Ltd",
-    "HONG KONG UGREEN LIMITED",
-    "Jiangyin Wonder Electronic Co.,Ltd.",
-    "Liftem Sp. o.o.",
-    "NETGEAR INC",
-    "Remotec Technology Ltd.",
-    "Shenzhen Fine Offset Electronics Co., Ltd.",
-    "Shenzhen Hope MIEL Co., Ltd - HOPERF"
+    "Renesas Electronics Corporation",
+    "SAMJIN Co. Ltd",
+    "YKK AP Inc."
   ],
-  "removed_companies": [],
+  "removed_companies": [
+    "NETGEAR INC",
+    "Sichuan Changhong Neonet Technologies Co.,Ltd."
+  ],
   "new_products": [
     {
-      "company": "AM Co., Ltd",
-      "product_name": "HR03",
-      "device_type": "Infrastructure",
-      "sub_category": "Wi-Fi Access Point",
-      "product_type": "Thread Certified Component"
-    },
-    {
       "company": "Dexatek Technology Ltd.,",
-      "product_name": "SIGMACASA PIR Motion",
+      "product_name": "SIGMACASA Weather",
       "device_type": "Sensor",
-      "sub_category": "Presence",
+      "sub_category": "Weather",
       "product_type": "Built on Thread"
     },
     {
-      "company": "HONG KONG UGREEN LIMITED",
-      "product_name": "Network Attached Storage",
-      "device_type": "Infrastructure",
-      "sub_category": "Gateway",
-      "product_type": "Thread Certified Component"
-    },
-    {
-      "company": "Jiangyin Wonder Electronic Co.,Ltd.",
-      "product_name": "RDWD4100D Matter Module",
+      "company": "IKEA of Sweden AB",
+      "product_name": "LÄNGDMÅTT pendant",
       "device_type": "Lighting",
       "sub_category": "Light",
       "product_type": "Built on Thread"
     },
     {
-      "company": "Liftem Sp. o.o.",
-      "product_name": "4S_ONE",
-      "device_type": "Window covering",
-      "sub_category": "Blind",
-      "product_type": "Built on Thread"
-    },
-    {
-      "company": "MIWA LOCK Co., LTD.",
-      "product_name": "MAMOLO",
-      "device_type": "Safety",
-      "sub_category": "Door lock",
-      "product_type": "Built on Thread"
-    },
-    {
-      "company": "MIWA LOCK Co., LTD.",
-      "product_name": "PiACKⅣsmart",
-      "device_type": "Safety",
-      "sub_category": "Door lock",
-      "product_type": "Built on Thread"
-    },
-    {
-      "company": "NETGEAR INC",
-      "product_name": "Orbi 11BE WiFi 7 Tri-band Router",
-      "device_type": "Infrastructure",
-      "sub_category": "Wi-Fi Access Point",
-      "product_type": "Thread Certified Component"
-    },
-    {
-      "company": "Nuki Home Solutions GmbH",
-      "product_name": "Nuki Smart Module",
-      "device_type": "Safety",
-      "sub_category": "Door lock",
-      "product_type": "Built on Thread"
-    },
-    {
-      "company": "Qingdao Heffeix Technology Co., Ltd",
-      "product_name": "Heffeix-LEDController",
-      "device_type": "Automation control",
-      "sub_category": "Lighting",
-      "product_type": "Built on Thread"
-    },
-    {
-      "company": "Qingdao Heffeix Technology Co., Ltd",
-      "product_name": "Heffeix-PushButtonModule",
-      "device_type": "Automation control",
+      "company": "Inovelli Labs Corporation",
+      "product_name": "Smart Dimmer Switch",
+      "device_type": "Lighting",
       "sub_category": "Switch",
       "product_type": "Built on Thread"
     },
     {
-      "company": "Qualcomm Inc.",
-      "product_name": "FastConnect 8800",
+      "company": "Inovelli Labs Corporation",
+      "product_name": "Smart On/Off Switch",
+      "device_type": "Lighting",
+      "sub_category": "Switch",
+      "product_type": "Built on Thread"
+    },
+    {
+      "company": "Lumi United Technology Co., Ltd",
+      "product_name": "Camera Hub G520 (Wired)",
+      "device_type": "Automation control",
+      "sub_category": "Hub",
+      "product_type": "Built on Thread"
+    },
+    {
+      "company": "Renesas Electronics Corporation",
+      "product_name": "RA6B1",
       "device_type": "Chipset",
       "sub_category": "-",
       "product_type": "Thread Certified Component"
     },
     {
-      "company": "Remotec Technology Ltd.",
-      "product_name": "Matter over thread occupancy sensor",
+      "company": "SAMJIN Co. Ltd",
+      "product_name": "ThingsOne Presence Sensor",
       "device_type": "Sensor",
       "sub_category": "Presence",
       "product_type": "Built on Thread"
     },
     {
-      "company": "Remotec Technology Ltd.",
-      "product_name": "Smart Lighting Switch",
-      "device_type": "Lighting",
-      "sub_category": "Switch",
+      "company": "Schneider Electric",
+      "product_name": "Intelligent Thermostat",
+      "device_type": "HVAC",
+      "sub_category": "-",
       "product_type": "Built on Thread"
     },
     {
-      "company": "Shenzhen Fine Offset Electronics Co., Ltd.",
-      "product_name": "Ecowitt MH51",
-      "device_type": "Sensor",
-      "sub_category": "Agricultural",
-      "product_type": "Built on Thread"
+      "company": "Schneider Electric",
+      "product_name": "PoE Wi-Fi Access Point",
+      "device_type": "Infrastructure",
+      "sub_category": "Wi-Fi Access Point",
+      "product_type": "Thread Certified Component"
     },
     {
       "company": "Shenzhen Heiman Technology Co., Ltd.",
-      "product_name": "Smart Smoke and Carbon Monoxide Alarm",
-      "device_type": "Safety",
-      "sub_category": "Smoke alarm",
+      "product_name": "Smart Multi-State Sensor",
+      "device_type": "Sensor",
+      "sub_category": "-",
       "product_type": "Built on Thread"
     },
     {
       "company": "Tedee Sp. z o.o.",
-      "product_name": "Tedee PRO2",
+      "product_name": "Prosegur GO2",
       "device_type": "Safety",
       "sub_category": "Door lock",
       "product_type": "Built on Thread"
     },
     {
-      "company": "Telink Semiconductor (Shanghai) Co., Ltd.",
-      "product_name": "TL521X Series SoC",
+      "company": "Texas Instruments Inc.",
+      "product_name": "TI Simplelink Wireless MCU",
       "device_type": "Chipset",
       "sub_category": "-",
       "product_type": "Thread Certified Component"
     },
     {
-      "company": "ThirdReality, Inc.",
-      "product_name": "Smart Color Bulb TML1",
-      "device_type": "Lighting",
-      "sub_category": "Bulb",
-      "product_type": "Built on Thread"
-    },
-    {
-      "company": "ThirdReality, Inc.",
-      "product_name": "Smart Plug TP1",
+      "company": "YKK AP Inc.",
+      "product_name": "Smart Home Hub(Door)",
       "device_type": "Automation control",
-      "sub_category": "Smart plug",
+      "sub_category": "-",
       "product_type": "Built on Thread"
     },
     {
-      "company": "Watts Water Technologies",
-      "product_name": "tekmar Smart Boiler Control 294BAC",
+      "company": "YKK AP Inc.",
+      "product_name": "Smart Home Hub(Window/Shutter)",
+      "device_type": "Automation control",
+      "sub_category": "-",
+      "product_type": "Built on Thread"
+    },
+    {
+      "company": "tado",
+      "product_name": "Smart Thermostat X Gen2 Underfloor Heating",
       "device_type": "HVAC",
-      "sub_category": "Heating",
+      "sub_category": "Temperature",
       "product_type": "Built on Thread"
     }
   ],
-  "removed_products": [],
-  "changed_products": [
+  "removed_products": [
     {
-      "company": "Shenzhen Haojai Lianchuang Technology Co.,Ltd",
-      "product_name": "Smart Curtain",
-      "changes": [
-        {
-          "field": "sub_category",
-          "old": "Blind",
-          "new": "Blind, Curtain"
-        }
-      ]
+      "company": "IKEA of Sweden AB",
+      "product_name": "MYGGSPRAY wrlss mtn sensor (E2706)"
+    },
+    {
+      "company": "Lumi United Technology Co., Ltd",
+      "product_name": "Downlight H1"
+    },
+    {
+      "company": "NETGEAR INC",
+      "product_name": "Orbi 11BE WiFi 7 Tri-band Router"
+    },
+    {
+      "company": "Sichuan Changhong Neonet Technologies Co.,Ltd.",
+      "product_name": "Water Leak Detector"
+    },
+    {
+      "company": "Texas Instruments Inc.",
+      "product_name": "EOL - CC1352R/P"
     }
   ],
+  "changed_products": [],
   "stats": {
-    "total_products_new": 503,
-    "total_products_old": 482,
-    "total_companies_new": 145,
-    "total_companies_old": 137,
-    "new_products_count": 21,
-    "removed_products_count": 0,
-    "new_companies_count": 8,
-    "removed_companies_count": 0,
-    "changed_products_count": 1
+    "total_products_new": 513,
+    "total_products_old": 503,
+    "total_companies_new": 146,
+    "total_companies_old": 145,
+    "new_products_count": 15,
+    "removed_products_count": 5,
+    "new_companies_count": 3,
+    "removed_companies_count": 2,
+    "changed_products_count": 0
   }
 }
